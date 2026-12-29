@@ -3,8 +3,8 @@
 Official Privacy Policy and `app-ads.txt` for **PaperPing** (`com.paperping`), a privacy-first on-device Android document scanner and reminder app by **Blue Sky Technologies**.
 
 ## Live URLs
-- **Privacy Policy:** https://blueskytechnologies06-creator.github.io/paperping-privacy/
-- **`app-ads.txt`:** https://blueskytechnologies06-creator.github.io/paperping-privacy/app-ads.txt
+- **Privacy Policy:** https://blueskytechnologies06-creator.github.io/paperping-privacy-policy/
+- **`app-ads.txt`:** https://blueskytechnologies06-creator.github.io/paperping-privacy-policy/app-ads.txt
 
 ## Summary
 - Your scanned documents, images, OCR text, tags, notes, and reminders stay **100% on your device**.
