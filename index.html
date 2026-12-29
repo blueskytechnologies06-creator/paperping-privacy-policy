@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaperPing — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for PaperPing, a private on-device Android document scanner with reminders." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #3b5bdb;
+      --accent-soft: #edf2ff;
+      --success: #15803d;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border: #273449;
+        --accent: #748ffc;
+        --accent-soft: #1b254b;
+        --success: #4ade80;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: #3b5bdb;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.2;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .summary-card {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin: 24px 0 32px;
+    }
+
+    .summary-card h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--accent);
+      border: none;
+      padding: 0;
+    }
+
+    .summary-card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 28px 0 10px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    p, li {
+      color: var(--text-secondary);
+      font-size: 15.5px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    code {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--success);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 3H14L19 8V20C19 20.55 18.55 21 18 21H6C5.45 21 5 20.55 5 20V4C5 3.45 5.45 3 6 3Z" fill="#FFFFFF"/>
+            <path d="M14 3L19 8H15C14.45 8 14 7.55 14 7V3Z" fill="#DBE4FF"/>
+            <circle cx="17.5" cy="5.5" r="3" fill="#FCC419" stroke="#FFFFFF" stroke-width="1.5"/>
+          </svg>
+        </span>
+        PaperPing
+      </div>
+      <div class="badge">Privacy-First &middot; On-Device Storage</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 29, 2026 &middot; Package: <code>com.paperping</code></p>
+    </header>
+
+    <div class="summary-card">
+      <h2>Short summary</h2>
+      <ul>
+        <li><strong>Your scanned documents never leave your phone.</strong> PaperPing has no login, no account, and no cloud server.</li>
+        <li>OCR text extraction, smart date/amount detection, search, PDF creation, AES-128 PDF locking, AES-256-GCM backups, and biometric app lock all run <strong>100% locally on your device</strong>.</li>
+        <li>The only network service used by PaperPing is <strong>Google AdMob</strong> (with Google UMP consent) for one Home banner and optional user-initiated rewarded video ads.</li>
+      </ul>
+    </div>
+
+    <main class="card">
+      <h2>1. Who we are</h2>
+      <p>
+        This Privacy Policy explains how <strong>PaperPing</strong> (Android package <code>com.paperping</code>),
+        developed by <strong>Blue Sky Technologies</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;),
+        handles information when you use the PaperPing mobile application.
+      </p>
+
+      <h2>2. Information that stays strictly on your device</h2>
+      <p>PaperPing does <strong>not</strong> create accounts, run a backend server, or upload your personal documents. The following data is stored exclusively inside your phone&rsquo;s private app storage (with Android cloud auto-backup disabled via <code>android:allowBackup=&quot;false&quot;</code>):</p>
+      <ul>
+        <li>Scanned document images and thumbnails</li>
+        <li>On-device OCR extracted text and text bounding boxes</li>
+        <li>Document titles, categories, notes, tags, amounts, reference numbers, and important dates</li>
+        <li>Local reminder schedules and app preferences (theme, OCR language, App Lock toggle, credit balance)</li>
+      </ul>
+      <p>
+        <strong>Zero document content is ever transmitted to us, to analytics providers, or to advertising networks.</strong>
+      </p>
+
+      <h2>3. On-device processing &amp; permissions</h2>
+      <ul>
+        <li><strong>Camera / Document Scanner:</strong> Scanning uses Google ML Kit Document Scanner directly on your device to capture, crop, and filter pages.</li>
+        <li><strong>Offline Text Recognition (OCR):</strong> Bundled ML Kit Text Recognition models run locally (Latin/English, Devanagari, Chinese, Japanese, Korean) — even in Airplane Mode.</li>
+        <li><strong>Notifications:</strong> Used solely to deliver local reminders you confirm for upcoming bills, warranties, and renewals.</li>
+        <li><strong>Biometric / Device Credential:</strong> When you enable App Lock, Android&rsquo;s system <code>BiometricPrompt</code> verifies your identity locally. PaperPing never sees, stores, or transmits biometric data.</li>
+        <li><strong>Export, Share &amp; Encrypted Backup:</strong> Files are shared only when you explicitly tap Export, Share, Calendar (<code>.ics</code>), or Encrypted Backup (<code>.ppbak</code> encrypted locally with AES-256-GCM using a password you choose and never saved by PaperPing).</li>
+      </ul>
+
+      <h2>4. Advertising &amp; Google UMP Consent (Third-Party Data)</h2>
+      <p>
+        To keep unlimited scanning, reminders, and watermark-free PDF/JPG exports free, PaperPing displays:
+      </p>
+      <ul>
+        <li>One small adaptive banner ad on the Home screen only</li>
+        <li>Optional, user-initiated rewarded video ads (1 ad = 3 credits for password-protected PDF, merge, split, or copying extracted text)</li>
+      </ul>
+      <p>
+        Ads are served by <strong>Google AdMob</strong> (Google LLC). Google AdMob and its SDK may automatically collect and process certain device and usage information, including:
+      </p>
+      <ul>
+        <li>Android Advertising ID (or resettable device identifiers)</li>
+        <li>Approximate location (derived from IP address)</li>
+        <li>Ad interaction data, crash logs, and performance diagnostics</li>
+      </ul>
+      <p>
+        Before initializing AdMob, PaperPing uses Google&rsquo;s <strong>User Messaging Platform (UMP)</strong> to request and respect consent preferences where required (including the EEA, UK, and Switzerland). When consent is not granted for personalized ads, PaperPing requests non-personalized ads. You can review or update your consent choices anytime inside <strong>Settings &rarr; Manage ad privacy preferences</strong> when applicable.
+      </p>
+      <p>
+        Learn how Google uses information from apps that use its services:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Partner Sites Policy</a>
+        and
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+
+      <h2>5. Data retention &amp; deletion</h2>
+      <p>
+        Because we do not store your data on any server, <strong>you have complete control over your data at all times</strong>:
+      </p>
+      <ul>
+        <li>Deleting a document moves it to the in-app <strong>Trash</strong>, where it is automatically erased after <strong>30 days</strong> (or immediately if you tap <em>Delete forever</em> or <em>Empty</em>).</li>
+        <li>Uninstalling PaperPing or clearing app storage permanently deletes all locally stored documents, OCR text, reminders, and preferences immediately.</li>
+        <li>You can reset or limit your Advertising ID anytime in Android <strong>Settings &rarr; Google &rarr; Ads</strong>.</li>
+      </ul>
+
+      <h2>6. Children&rsquo;s privacy</h2>
+      <p>
+        PaperPing is not directed to children under the age of 13 (or the minimum age required in your country), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Security</h2>
+      <p>
+        PaperPing protects your data by keeping it strictly on your device inside app-private storage, disabling automatic OS cloud backups, offering optional Biometric/PIN App Lock, supporting AES-128 password-protected PDF exports, and encrypting local backups with AES-256-GCM (PBKDF2-HMAC-SHA256 key derivation).
+      </p>
+
+      <h2>8. Changes to this Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time (for example, when adding new features or updating third-party SDK disclosures). Updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact us</h2>
+      <p>
+        If you have any questions or privacy requests regarding PaperPing, contact us at:
+        <br />
+        <strong>Email:</strong> <a href="mailto:blueskytechnologies06@gmail.com">blueskytechnologies06@gmail.com</a>
+        <br />
+        <strong>Developer:</strong> Blue Sky Technologies
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 PaperPing &middot; Private on-device document scanner for Android
+    </footer>
+  </div>
+</body>
+</html>
