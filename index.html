@@ -1,299 +1,1509 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PaperPing — Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for PaperPing, a private on-device Android document scanner with reminders." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaperPing — Privacy Policy &amp; Official Legal Disclosure</title>
+  <meta name="description" content="Official Privacy Policy, Google Play Data Safety disclosure, and feature overview for PaperPing (com.paperping). Privacy-first offline document scanner, on-device OCR, and smart due-date reminders. Contact: blueskytechnologies06@gmail.com">
+  <link rel="icon" type="image/jpeg" href="./assets/images/app-icon.jpg">
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --text-secondary: #475569;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
-      --accent: #3b5bdb;
-      --accent-soft: #edf2ff;
-      --success: #15803d;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b1120;
-        --surface: #111827;
-        --text: #f8fafc;
-        --text-secondary: #cbd5e1;
-        --text-muted: #94a3b8;
-        --border: #273449;
-        --accent: #748ffc;
-        --accent-soft: #1b254b;
-        --success: #4ade80;
-      }
+      --bg-dark: #080D1A;
+      --bg-card: #0F172A;
+      --bg-card-hover: #162038;
+      --bg-surface: #131D33;
+      --border-subtle: #1E2C47;
+      --border-accent: #38BDF8;
+      --primary: #3B5BDB;
+      --primary-light: #748FFC;
+      --primary-glow: rgba(59, 91, 219, 0.28);
+      --accent: #38BDF8;
+      --accent-cyan: #06B6D4;
+      --accent-glow: rgba(56, 189, 248, 0.22);
+      --amber: #FBBF24;
+      --amber-bg: rgba(251, 191, 36, 0.14);
+      --success: #10B981;
+      --success-bg: rgba(16, 185, 129, 0.12);
+      --text-main: #F8FAFC;
+      --text-muted: #94A3B8;
+      --text-dim: #64748B;
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     }
 
     * {
       box-sizing: border-box;
-    }
-
-    body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 32px 16px 64px;
-    }
-
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-    }
-
-    header {
-      margin-bottom: 28px;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 12px;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 700;
-      font-size: 18px;
-    }
-
-    .logo {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: #3b5bdb;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    h1 {
-      font-size: 32px;
-      line-height: 1.2;
-      margin: 0 0 8px;
-      letter-spacing: -0.02em;
-    }
-
-    .updated {
-      font-size: 14px;
-      color: var(--text-muted);
-      margin: 0;
-    }
-
-    .summary-card {
-      background: var(--accent-soft);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px 22px;
-      margin: 24px 0 32px;
-    }
-
-    .summary-card h2 {
-      margin: 0 0 8px;
-      font-size: 16px;
-      color: var(--accent);
-      border: none;
       padding: 0;
     }
 
-    .summary-card ul {
-      margin: 0;
-      padding-left: 20px;
-      color: var(--text-secondary);
+    html {
+      scroll-behavior: smooth;
     }
 
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+    section, [id] {
+      scroll-margin-top: 85px;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    .glow-layer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 14% 12%, rgba(59, 91, 219, 0.16) 0%, transparent 42%),
+        radial-gradient(circle at 86% 28%, rgba(56, 189, 248, 0.11) 0%, transparent 45%),
+        radial-gradient(circle at 50% 82%, rgba(251, 191, 36, 0.05) 0%, transparent 48%);
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      background: rgba(8, 13, 26, 0.90);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle);
+      z-index: 100;
+      padding: 16px 0;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 0 20px var(--primary-glow);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .brand-text h1 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #FFFFFF 30%, #748FFC 72%, #38BDF8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    nav.nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    nav.nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    nav.nav-links a:hover {
+      color: #FFFFFF;
+    }
+
+    nav.nav-links .policy-btn {
+      background: linear-gradient(135deg, var(--primary) 0%, #38BDF8 100%);
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      box-shadow: 0 4px 14px var(--primary-glow);
+      transition: transform 0.15s ease;
+    }
+
+    nav.nav-links .policy-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    section.hero {
+      position: relative;
+      padding: 60px 0 40px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    #scanCanvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.65;
+    }
+
+    .hero-content-wrap {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Live Offline Status Ticker */
+    .status-ticker-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(15, 23, 42, 0.86);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 6px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 0 25px var(--accent-glow);
+      backdrop-filter: blur(8px);
+    }
+
+    .ticker-icon-live {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      height: 14px;
+    }
+
+    .ticker-wave {
+      display: inline-block;
+      width: 3px;
+      height: 10px;
+      background: var(--amber);
+      border-radius: 2px;
+      animation: pulseBar 1.2s ease-in-out infinite;
+    }
+
+    .ticker-wave:nth-child(2) { animation-delay: 0.2s; height: 14px; background: var(--accent); }
+    .ticker-wave:nth-child(3) { animation-delay: 0.4s; height: 8px; background: var(--success); }
+
+    @keyframes pulseBar {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.45; }
+      50% { transform: scaleY(1.15); opacity: 1; }
+    }
+
+    .ticker-text {
+      font-size: 0.84rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: #E2E8F0;
+      letter-spacing: -0.01em;
+    }
+
+    .ticker-cursor {
+      display: inline-block;
+      width: 6px;
+      height: 12px;
+      background: var(--accent);
+      margin-left: 2px;
+      animation: blink 0.9s infinite;
+      vertical-align: middle;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.10);
+      border: 1px solid rgba(16, 185, 129, 0.30);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #A7F3D0;
+      margin: 0 auto 20px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 10px var(--success);
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { transform: scale(0.92); opacity: 0.75; }
+      50% { transform: scale(1.15); opacity: 1; }
+    }
+
+    .hero-title {
+      font-size: 2.9rem;
+      line-height: 1.14;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+      max-width: 880px;
+      margin-left: auto;
+      margin-right: auto;
+      background: linear-gradient(135deg, #FFFFFF 0%, #748FFC 28%, #38BDF8 58%, #FBBF24 85%, #FFFFFF 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerTitle 8s linear infinite;
+    }
+
+    @keyframes shimmerTitle {
+      0% { background-position: 0% center; }
+      100% { background-position: 220% center; }
+    }
+
+    .hero-subtitle {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      max-width: 740px;
+      margin: 0 auto 32px;
+      line-height: 1.6;
+    }
+
+    /* Feature Banner & Floating Chips */
+    .banner-relative-container {
+      position: relative;
+      max-width: 920px;
+      margin: 0 auto 48px;
+    }
+
+    .feature-banner-box {
+      width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.62), 0 0 38px rgba(59, 91, 219, 0.24);
+      background: #050914;
+      aspect-ratio: 1024 / 500;
+      position: relative;
+    }
+
+    .feature-banner-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Laser scan beam animation */
+    .scanner-beam {
+      position: absolute;
+      top: 0;
+      left: -40%;
+      width: 34%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.12) 30%, rgba(56, 189, 248, 0.48) 80%, rgba(255, 255, 255, 0.78) 100%);
+      transform: skewX(-20deg);
+      pointer-events: none;
+      animation: scanBeam 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      filter: blur(2px);
+      z-index: 2;
+    }
+
+    @keyframes scanBeam {
+      0% { left: -40%; opacity: 0; }
+      10% { opacity: 0.75; }
+      38% { left: 125%; opacity: 0.75; }
+      40% { opacity: 0; }
+      100% { left: 125%; opacity: 0; }
+    }
+
+    /* Floating Feature Badges */
+    .floating-chip {
+      position: absolute;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.58), 0 0 15px rgba(59, 91, 219, 0.25);
+      backdrop-filter: blur(8px);
+      animation: floatChip 4s ease-in-out infinite;
+    }
+
+    .floating-chip.chip-1 { top: 16px; left: -24px; animation-delay: 0s; }
+    .floating-chip.chip-2 { bottom: 20px; left: -20px; animation-delay: 1.5s; }
+    .floating-chip.chip-3 { top: 24px; right: -24px; animation-delay: 0.8s; }
+    .floating-chip.chip-4 { bottom: 16px; right: -20px; animation-delay: 2.2s; }
+
+    @keyframes floatChip {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @media (max-width: 1020px) {
+      .floating-chip { display: none; }
+    }
+
+    /* Entrance Animations */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.24s; }
+    .delay-3 { animation-delay: 0.38s; }
+    .delay-4 { animation-delay: 0.52s; }
+
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Summary Pillars */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 50px;
+    }
+
+    .pillar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
       border-radius: 16px;
-      padding: 28px;
+      padding: 22px;
+      text-align: left;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    h2 {
+    .pillar-card:hover {
+      border-color: rgba(116, 143, 252, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .pillar-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Google Play Store Section */
+    section.download-section {
+      padding: 10px 0 60px;
+    }
+
+    .download-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.96) 0%, rgba(22, 32, 56, 0.96) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 24px;
+      padding: 38px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .download-card::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 440px;
+      height: 180px;
+      background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .download-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.80rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 14px;
+    }
+
+    .download-card h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .download-card p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .playstore-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 14px;
+      padding: 12px 26px;
+      color: #FFFFFF;
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+
+    .playstore-button:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 30px rgba(56, 189, 248, 0.25);
+    }
+
+    .playstore-icon {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .playstore-text-group { text-align: left; }
+
+    .playstore-sub {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #CBD5E1;
+      font-weight: 600;
+      line-height: 1;
+      margin-bottom: 3px;
+    }
+
+    .playstore-main {
+      display: block;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+    }
+
+    /* Screenshots Gallery Section */
+    section.screenshots-section {
+      padding: 40px 0 70px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      color: #FFFFFF;
+    }
+
+    .section-header p {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .screenshot-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .screenshot-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+      box-shadow: 0 12px 30px rgba(56, 189, 248, 0.16);
+    }
+
+    .screenshot-img-box {
+      width: 100%;
+      background: #050914;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+    }
+
+    .screenshot-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .screenshot-card:hover .screenshot-img-box img {
+      transform: scale(1.02);
+    }
+
+    .screenshot-info {
+      padding: 14px 16px;
+      text-align: left;
+    }
+
+    .screenshot-tag {
+      font-size: 0.70rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .screenshot-info h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .screenshot-info p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.94);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active { display: flex; }
+
+    .lightbox-content {
+      max-width: 90vw;
+      max-height: 90vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 82vh;
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .lightbox-caption {
+      margin-top: 14px;
+      color: var(--text-main);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -46px;
+      right: 0;
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #FFFFFF;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       font-size: 20px;
-      margin: 28px 0 10px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
     }
 
-    h2:first-child {
-      margin-top: 0;
-      padding-top: 0;
-      border-top: none;
+    /* Privacy Policy Document Section */
+    section.policy-section {
+      padding: 50px 0 80px;
+      border-top: 1px solid var(--border-subtle);
     }
 
-    p, li {
-      color: var(--text-secondary);
-      font-size: 15.5px;
+    .policy-doc-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 24px;
+      padding: 44px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.42);
     }
 
-    ul {
-      padding-left: 20px;
+    .policy-header {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
     }
 
-    li {
-      margin-bottom: 6px;
+    .policy-header h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 10px;
     }
 
-    a {
+    .policy-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .policy-meta strong { color: var(--accent); }
+
+    .policy-content h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin: 32px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .policy-content h3::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: linear-gradient(180deg, var(--primary-light), var(--accent));
+      border-radius: 2px;
+    }
+
+    .policy-content p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.7;
+    }
+
+    .policy-content ul {
+      margin: 0 0 18px 24px;
+      color: var(--text-muted);
+    }
+
+    .policy-content li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .policy-content a {
       color: var(--accent);
+      text-decoration: underline;
     }
 
-    code {
-      background: var(--accent-soft);
-      color: var(--accent);
+    .policy-content code {
+      background: rgba(116, 143, 252, 0.12);
+      color: #C7D2FE;
       padding: 2px 6px;
       border-radius: 6px;
-      font-size: 0.9em;
+      font-size: 0.86em;
     }
 
-    .badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--success);
-      font-size: 12px;
+    .callout-box {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 20px 0;
+      color: #E2E8F0;
+    }
+
+    .callout-box strong { color: #FFFFFF; }
+
+    .contact-box {
+      background: rgba(59, 91, 219, 0.12);
+      border: 1px solid rgba(116, 143, 252, 0.34);
+      border-radius: 12px;
+      padding: 22px;
+      margin: 24px 0;
+    }
+
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: underline;
       font-weight: 600;
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-bottom: 12px;
     }
 
-    footer {
+    /* Google Play Data Safety Table */
+    .data-table-wrapper {
+      overflow-x: auto;
+      margin: 24px 0;
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.90rem;
+    }
+
+    table.data-table th, table.data-table td {
+      padding: 14px 16px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    table.data-table th {
+      background: var(--bg-surface);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    table.data-table td { color: var(--text-muted); }
+
+    table.data-table tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .status-tag {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .status-tag.none {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+    }
+
+    .status-tag.yes {
+      background: var(--amber-bg);
+      color: var(--amber);
+      border: 1px solid rgba(251, 191, 36, 0.38);
+    }
+
+    .status-tag.local {
+      background: var(--primary-glow);
+      color: #C7D2FE;
+      border: 1px solid rgba(116, 143, 252, 0.4);
+    }
+
+    /* Footer */
+    footer.site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #050812;
+      padding: 40px 0;
       text-align: center;
-      margin-top: 32px;
-      font-size: 13px;
+      font-size: 0.88rem;
+      color: var(--text-dim);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 14px;
+    }
+
+    .footer-links a {
       color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover { color: #FFFFFF; }
+
+    @media (max-width: 768px) {
+      .hero-title { font-size: 2.1rem; }
+      .policy-doc-container { padding: 22px; }
+      nav.nav-links a:not(.policy-btn) { display: none; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <span class="logo" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M6 3H14L19 8V20C19 20.55 18.55 21 18 21H6C5.45 21 5 20.55 5 20V4C5 3.45 5.45 3 6 3Z" fill="#FFFFFF"/>
-            <path d="M14 3L19 8H15C14.45 8 14 7.55 14 7V3Z" fill="#DBE4FF"/>
-            <circle cx="17.5" cy="5.5" r="3" fill="#FCC419" stroke="#FFFFFF" stroke-width="1.5"/>
-          </svg>
-        </span>
-        PaperPing
-      </div>
-      <div class="badge">Privacy-First &middot; On-Device Storage</div>
-      <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: December 29, 2026 &middot; Package: <code>com.paperping</code></p>
-    </header>
+  <div class="glow-layer"></div>
 
-    <div class="summary-card">
-      <h2>Short summary</h2>
-      <ul>
-        <li><strong>Your scanned documents never leave your phone.</strong> PaperPing has no login, no account, and no cloud server.</li>
-        <li>OCR text extraction, smart date/amount detection, search, PDF creation, AES-128 PDF locking, AES-256-GCM backups, and biometric app lock all run <strong>100% locally on your device</strong>.</li>
-        <li>The only network service used by PaperPing is <strong>Google AdMob</strong> (with Google UMP consent) for one Home banner and optional user-initiated rewarded video ads.</li>
-      </ul>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#overview" class="brand-group">
+        <img src="./assets/images/app-icon.jpg" alt="PaperPing Logo" class="brand-logo">
+        <div class="brand-text">
+          <h1>PaperPing</h1>
+          <span>Privacy-First Document Scanner</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#download">Google Play</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#data-safety">Data Safety</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy-policy" class="policy-btn">Privacy Policy</a>
+      </nav>
     </div>
+  </header>
 
-    <main class="card">
-      <h2>1. Who we are</h2>
-      <p>
-        This Privacy Policy explains how <strong>PaperPing</strong> (Android package <code>com.paperping</code>),
-        developed by <strong>Blue Sky Technologies</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;),
-        handles information when you use the PaperPing mobile application.
-      </p>
+  <!-- Hero / Overview Section -->
+  <section class="hero" id="overview">
+    <canvas id="scanCanvas"></canvas>
 
-      <h2>2. Information that stays strictly on your device</h2>
-      <p>PaperPing does <strong>not</strong> create accounts, run a backend server, or upload your personal documents. The following data is stored exclusively inside your phone&rsquo;s private app storage (with Android cloud auto-backup disabled via <code>android:allowBackup=&quot;false&quot;</code>):</p>
-      <ul>
-        <li>Scanned document images and thumbnails</li>
-        <li>On-device OCR extracted text and text bounding boxes</li>
-        <li>Document titles, categories, notes, tags, amounts, reference numbers, and important dates</li>
-        <li>Local reminder schedules and app preferences (theme, OCR language, App Lock toggle, credit balance)</li>
-      </ul>
-      <p>
-        <strong>Zero document content is ever transmitted to us, to analytics providers, or to advertising networks.</strong>
-      </p>
+    <div class="container hero-content-wrap">
+      <!-- Live Status Ticker -->
+      <div class="status-ticker-wrap fade-in-up delay-1">
+        <div class="ticker-icon-live">
+          <span class="ticker-wave"></span>
+          <span class="ticker-wave"></span>
+          <span class="ticker-wave"></span>
+        </div>
+        <span class="ticker-text" id="statusTickerText">Initializing offline document vault...</span>
+        <span class="ticker-cursor"></span>
+      </div>
 
-      <h2>3. On-device processing &amp; permissions</h2>
-      <ul>
-        <li><strong>Camera / Document Scanner:</strong> Scanning uses Google ML Kit Document Scanner directly on your device to capture, crop, and filter pages.</li>
-        <li><strong>Offline Text Recognition (OCR):</strong> Bundled ML Kit Text Recognition models run locally (Latin/English, Devanagari, Chinese, Japanese, Korean) — even in Airplane Mode.</li>
-        <li><strong>Notifications:</strong> Used solely to deliver local reminders you confirm for upcoming bills, warranties, and renewals.</li>
-        <li><strong>Biometric / Device Credential:</strong> When you enable App Lock, Android&rsquo;s system <code>BiometricPrompt</code> verifies your identity locally. PaperPing never sees, stores, or transmits biometric data.</li>
-        <li><strong>Export, Share &amp; Encrypted Backup:</strong> Files are shared only when you explicitly tap Export, Share, Calendar (<code>.ics</code>), or Encrypted Backup (<code>.ppbak</code> encrypted locally with AES-256-GCM using a password you choose and never saved by PaperPing).</li>
-      </ul>
+      <div>
+        <div class="badge-pill fade-in-up delay-2">
+          <div class="pulse-dot"></div>
+          <span>100% On-Device Storage &bull; No Login &bull; Zero Cloud Sync</span>
+        </div>
+      </div>
 
-      <h2>4. Advertising &amp; Google UMP Consent (Third-Party Data)</h2>
-      <p>
-        To keep unlimited scanning, reminders, and watermark-free PDF/JPG exports free, PaperPing displays:
-      </p>
-      <ul>
-        <li>One small adaptive banner ad on the Home screen only</li>
-        <li>Optional, user-initiated rewarded video ads (1 ad = 3 credits for password-protected PDF, merge, split, or copying extracted text)</li>
-      </ul>
-      <p>
-        Ads are served by <strong>Google AdMob</strong> (Google LLC). Google AdMob and its SDK may automatically collect and process certain device and usage information, including:
-      </p>
-      <ul>
-        <li>Android Advertising ID (or resettable device identifiers)</li>
-        <li>Approximate location (derived from IP address)</li>
-        <li>Ad interaction data, crash logs, and performance diagnostics</li>
-      </ul>
-      <p>
-        Before initializing AdMob, PaperPing uses Google&rsquo;s <strong>User Messaging Platform (UMP)</strong> to request and respect consent preferences where required (including the EEA, UK, and Switzerland). When consent is not granted for personalized ads, PaperPing requests non-personalized ads. You can review or update your consent choices anytime inside <strong>Settings &rarr; Manage ad privacy preferences</strong> when applicable.
-      </p>
-      <p>
-        Learn how Google uses information from apps that use its services:
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Partner Sites Policy</a>
-        and
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      <h1 class="hero-title fade-in-up delay-2">Scan Papers. Never Miss a Due Date.</h1>
+      <p class="hero-subtitle fade-in-up delay-3">
+        PaperPing is a minimal, privacy-first Android document scanner. Scan bills, warranties, IDs, receipts, and policies with offline OCR across 5 scripts, confirm smart date reminders, and lock everything locally on your phone.
       </p>
 
-      <h2>5. Data retention &amp; deletion</h2>
-      <p>
-        Because we do not store your data on any server, <strong>you have complete control over your data at all times</strong>:
-      </p>
-      <ul>
-        <li>Deleting a document moves it to the in-app <strong>Trash</strong>, where it is automatically erased after <strong>30 days</strong> (or immediately if you tap <em>Delete forever</em> or <em>Empty</em>).</li>
-        <li>Uninstalling PaperPing or clearing app storage permanently deletes all locally stored documents, OCR text, reminders, and preferences immediately.</li>
-        <li>You can reset or limit your Advertising ID anytime in Android <strong>Settings &rarr; Google &rarr; Ads</strong>.</li>
-      </ul>
+      <!-- Official Feature Graphic with Floating Badges & Scan Beam -->
+      <div class="banner-relative-container fade-in-up delay-4">
+        <div class="floating-chip chip-1">
+          <span>📄 Offline ML Kit OCR (5 Scripts)</span>
+        </div>
+        <div class="floating-chip chip-2">
+          <span>🔔 Smart Due-Date Reminders</span>
+        </div>
+        <div class="floating-chip chip-3">
+          <span>🔒 AES-256 Encrypted Backup</span>
+        </div>
+        <div class="floating-chip chip-4">
+          <span>✨ Live Text &amp; PDF Tools</span>
+        </div>
 
-      <h2>6. Children&rsquo;s privacy</h2>
-      <p>
-        PaperPing is not directed to children under the age of 13 (or the minimum age required in your country), and we do not knowingly collect personal information from children.
-      </p>
+        <div class="feature-banner-box">
+          <div class="scanner-beam"></div>
+          <img src="./assets/images/feature-graphic.jpg" alt="PaperPing — Scan Papers. Never Miss a Due Date." loading="eager">
+        </div>
+      </div>
 
-      <h2>7. Security</h2>
-      <p>
-        PaperPing protects your data by keeping it strictly on your device inside app-private storage, disabling automatic OS cloud backups, offering optional Biometric/PIN App Lock, supporting AES-128 password-protected PDF exports, and encrypting local backups with AES-256-GCM (PBKDF2-HMAC-SHA256 key derivation).
-      </p>
+      <!-- Core Pillars -->
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <h3>🔒 100% Local Vault</h3>
+          <p>Documents, scanned images, notes, tags, and extracted OCR text are stored solely in your phone's private sandbox with <code>allowBackup="false"</code>.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>✈️ Offline OCR (5 Scripts)</h3>
+          <p>Bundled on-device ML Kit Text Recognition works in Airplane Mode across Latin/English, Devanagari, Chinese, Japanese, and Korean.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>🛡️ Zero Account &amp; App Lock</h3>
+          <p>No sign-up, no PaperPing servers, optional biometric/PIN App Lock, and password-locked AES-256-GCM <code>.ppbak</code> local backups.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>✨ Fair Ads, Free Core</h3>
+          <p>Unlimited watermark-free scans, reminders, search, and PDF/JPG export forever. Zero interstitials and optional rewarded credits for Pro PDF tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <h2>8. Changes to this Privacy Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time (for example, when adding new features or updating third-party SDK disclosures). Updates will be posted on this page with an updated effective date.
-      </p>
+  <!-- Google Play Store Download Section -->
+  <section class="download-section" id="download">
+    <div class="container">
+      <div class="download-card">
+        <div class="download-badge">Official Android Release</div>
+        <h2>Download PaperPing on Google Play</h2>
+        <p>
+          Scan bills, warranties, IDs, and receipts offline. Remember every renewal and due date with complete document privacy.
+        </p>
 
-      <h2>9. Contact us</h2>
-      <p>
-        If you have any questions or privacy requests regarding PaperPing, contact us at:
-        <br />
-        <strong>Email:</strong> <a href="mailto:blueskytechnologies06@gmail.com">blueskytechnologies06@gmail.com</a>
-        <br />
-        <strong>Developer:</strong> Blue Sky Technologies
-      </p>
-    </main>
+        <a href="https://play.google.com/store/apps/details?id=com.paperping" target="_blank" rel="noopener noreferrer" class="playstore-button">
+          <svg class="playstore-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3.609 1.814L13.793 12 3.61 22.186A2.373 2.373 0 013 20.485V3.515c0-.654.218-1.26.609-1.701z" fill="#00C3FF"/>
+            <path d="M17.18 8.614l-3.387 3.386 3.387 3.386 3.84-2.197c1.3-.743 1.3-1.954 0-2.697l-3.84-1.878z" fill="#FFC107"/>
+            <path d="M13.793 12L3.609 1.814C4.053 1.312 4.77 1 5.57 1.457l11.61 6.634L13.793 12z" fill="#00E676"/>
+            <path d="M13.793 12l3.387 3.386-11.61 6.634C4.77 22.477 4.053 22.165 3.609 21.663L13.793 12z" fill="#FF3D00"/>
+          </svg>
+          <div class="playstore-text-group">
+            <span class="playstore-sub">GET IT ON</span>
+            <span class="playstore-main">Google Play</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-      &copy; 2026 PaperPing &middot; Private on-device document scanner for Android
-    </footer>
+  <!-- Screenshots Gallery Section (7 Screens) -->
+  <section class="screenshots-section" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <h2>App Screenshots &amp; Interface</h2>
+        <p>Explore PaperPing's clean interface, offline OCR pipeline, Live Text selection, full-text search, PDF tools, home widget, and on-device security.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-1-home.jpg', 'Coming Up Dashboard — Never Miss a Due Date')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-1-home.jpg" alt="PaperPing Coming Up Home Screen" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Home Dashboard</span>
+            <h4>Never Miss a Due Date</h4>
+            <p>Scans grouped into Overdue, Next 7 Days, Later, and Completed.</p>
+          </div>
+        </div>
+
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-2-scan.jpg', 'Offline OCR & Smart Filing — Reads Offline, Reminds You')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-2-scan.jpg" alt="PaperPing Review Scan & Offline OCR" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Offline OCR</span>
+            <h4>Smart Filing &amp; Dates</h4>
+            <p>Auto-detects title, category, amount, ref #, and date candidates offline.</p>
+          </div>
+        </div>
+
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-3-livetext.jpg', 'Live Text Overlay — Tap Text Directly on Any Scan')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-3-livetext.jpg" alt="PaperPing Live Text Selection" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Live Text</span>
+            <h4>Tap Text on Any Scan</h4>
+            <p>Select exact invoice numbers, totals, and lines straight from OCR boxes.</p>
+          </div>
+        </div>
+
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-4-search.jpg', 'Full-Text Offline Search — Find Any Paper Instantly')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-4-search.jpg" alt="PaperPing FTS5 Offline Search" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">FTS5 Search</span>
+            <h4>Find Papers Instantly</h4>
+            <p>Search titles, categories, notes, tags, and full OCR text with snippets.</p>
+          </div>
+        </div>
+
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-5-pdf-tools.jpg', 'PDF Tools & Export — Watermark-Free PDF, Lock, Merge & Split')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-5-pdf-tools.jpg" alt="PaperPing PDF Tools & Export" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">PDF Tools</span>
+            <h4>Lock, Merge &amp; Split PDFs</h4>
+            <p>Free PDF/JPG export forever, plus AES-128 password-protected PDFs.</p>
+          </div>
+        </div>
+
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-6-widgets.jpg', 'Smart Alerts & Home Widget — Reminders, Recurring Cycles & Shortcuts')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-6-widgets.jpg" alt="PaperPing Smart Alerts & Home Widget" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Widgets &amp; Alerts</span>
+            <h4>Smart Alerts &amp; Widget</h4>
+            <p>Snooze 1d, Mark done, recurring rollover, .ics export &amp; home widget.</p>
+          </div>
+        </div>
+
+        <div class="screenshot-card" onclick="openLightbox('./assets/images/screenshot-7-privacy.jpg', 'Built for Privacy — Biometric Lock & AES-256 Backup')">
+          <div class="screenshot-img-box">
+            <img src="./assets/images/screenshot-7-privacy.jpg" alt="PaperPing Built for Privacy & App Lock" loading="lazy">
+          </div>
+          <div class="screenshot-info">
+            <span class="screenshot-tag">Privacy &amp; Security</span>
+            <h4>100% On-Device Control</h4>
+            <p>Biometric/PIN App Lock, AES-256-GCM .ppbak backups, and 30-day Trash.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightboxModal" onclick="closeLightbox(event)">
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="Full preview">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
   </div>
+
+  <!-- Official Privacy Policy Document -->
+  <section class="policy-section" id="privacy-policy">
+    <div class="container">
+      <div class="policy-doc-container">
+
+        <div class="policy-header">
+          <h2>Privacy Policy for PaperPing</h2>
+          <div class="policy-meta">
+            <span><strong>Effective Date:</strong> December 30, 2026</span>
+            <span><strong>Application Name:</strong> PaperPing</span>
+            <span><strong>Android Version:</strong> 1.0.0 (Package: <code>com.paperping</code>)</span>
+            <span><strong>Contact:</strong> <code>blueskytechnologies06@gmail.com</code></span>
+          </div>
+        </div>
+
+        <div class="policy-content">
+          <div class="callout-box">
+            <strong>Privacy Guarantee:</strong> PaperPing is built on a <strong>local-first, zero-cloud document architecture</strong>. Your scanned documents, page images, extracted OCR text, notes, tags, reminders, and encrypted backups stay strictly on your device. <strong>We do not upload, store, view, share, or sell your personal documents.</strong>
+          </div>
+
+          <h3>1. Introduction &amp; Core Principles</h3>
+          <p>
+            This Privacy Policy explains how <strong>PaperPing</strong> (Application ID: <code>com.paperping</code>), developed by <strong>BlueSky Technologies</strong>, handles information. Because people scan sensitive papers—utility bills, warranties, IDs, insurance policies, receipts, medical records, tax forms, and vehicle papers—PaperPing is engineered so document storage, OCR, search, reminders, PDF creation, and encryption run entirely on your device.
+          </p>
+          <p>
+            There is <strong>no user account, no login, no PaperPing backend server, and no cloud sync</strong>. Android automatic cloud backup is explicitly disabled via <code>android:allowBackup="false"</code>.
+          </p>
+
+          <h3>2. Information That NEVER Leaves Your Device</h3>
+          <p>PaperPing never collects, transmits, or uploads any of your document content or personal records:</p>
+          <ul>
+            <li><strong>Scanned Pages &amp; Imported Images:</strong> Captured through Google ML Kit Document Scanner or imported from your gallery and stored only inside the app's private local directory.</li>
+            <li><strong>Extracted OCR Text &amp; Live Text Boxes:</strong> Recognized locally on-device by bundled Google ML Kit Text Recognition v2 across 5 scripts (Latin/English, Devanagari, Chinese, Japanese, Korean).</li>
+            <li><strong>Document Metadata:</strong> Titles, categories, amounts, invoice/policy/serial reference numbers, tags, notes, due/expiry/renewal dates, and completion history are stored strictly in a local SQLite database with FTS5 full-text search.</li>
+            <li><strong>Reminders &amp; Calendar Exports:</strong> Local notification schedules (via <code>react-native-notify-kit</code>) are scheduled on your device. Exporting <code>.ics</code> calendar files is initiated directly by you.</li>
+            <li><strong>Biometric Authentication:</strong> Optional App Lock delegates exclusively to Android's system <code>BiometricPrompt</code> API. PaperPing never sees, receives, or stores fingerprint, face, or PIN data.</li>
+            <li><strong>Encrypted Backups &amp; Password PDFs:</strong> AES-256-GCM encrypted <code>.ppbak</code> backups and AES-128 password-protected PDFs are encrypted locally on-device. PaperPing never transmits or stores your passwords.</li>
+            <li><strong>Personal Identifiers:</strong> We do not ask for or collect your name, email address, phone number, physical address, or contacts.</li>
+          </ul>
+
+          <h3>3. Advertising &amp; Consent (Google Mobile Ads &amp; UMP)</h3>
+          <p>
+            To keep core scanning, offline OCR, reminders, search, and watermark-free PDF/JPG exports free forever, PaperPing displays limited, non-intrusive advertising using <strong>Google Mobile Ads (AdMob)</strong>:
+          </p>
+          <ul>
+            <li><strong>One small adaptive banner</strong> shown on the Home screen only.</li>
+            <li><strong>Zero interstitial (full-screen forced) ads.</strong></li>
+            <li><strong>Optional rewarded video ads</strong> started only when you tap to watch (<code>1 ad = 3 credits</code>) to unlock advanced PDF/text tools (password-protected PDF, merge documents, split pages, and copy extracted text).</li>
+          </ul>
+          <p>
+            <strong>Consent before initialization:</strong> PaperPing uses the <strong>Google User Messaging Platform (UMP)</strong> SDK with <code>delay_app_measurement_init: true</code>. The Google Mobile Ads SDK is initialized <em>only after</em> gathering consent where required (including EEA, UK, and Switzerland). Depending on your choices and region, you may receive personalized or non-personalized ads. You can update your ad privacy preferences anytime inside <em>Settings &rarr; Credits &amp; fair ads &rarr; Manage ad privacy preferences</em> (shown when required by your region).
+          </p>
+          <p>
+            When online and permitted to request ads, the Google Mobile Ads SDK may automatically collect and transmit limited data directly to Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob Privacy Guidelines</a>, such as:
+          </p>
+          <ul>
+            <li><strong>Device &amp; Advertising Identifiers:</strong> Android Advertising ID (GAID), subject to your OS settings and consent choices.</li>
+            <li><strong>Approximate Location:</strong> Inferred solely from your IP address by Google for ad serving and fraud prevention (PaperPing never requests GPS or precise location permissions).</li>
+            <li><strong>Ad Interaction &amp; Diagnostic Data:</strong> Ad views/clicks, app launch state, crash/error diagnostics, and performance metrics related to ad delivery.</li>
+          </ul>
+          <p>
+            <em>Crucially:</em> <strong>PaperPing never passes any document titles, OCR text, images, categories, amounts, dates, or notes to Google Mobile Ads or any third party.</strong> When your phone is offline or in Airplane Mode, ads are skipped and all core features continue to work normally.
+          </p>
+          <p>
+            PaperPing does <strong>not</strong> integrate Firebase Crashlytics, Firebase Analytics, or any separate user-behavior analytics SDK.
+          </p>
+
+          <h3>4. Local Storage, Encrypted Backups &amp; Data Deletion</h3>
+          <p>
+            All PaperPing data resides exclusively in the app's private local sandbox on your Android device. You have full control over your data:
+          </p>
+          <ul>
+            <li><strong>30-Day Trash &amp; Permanent Delete:</strong> Deleted documents move to Trash with an Undo option and can be permanently erased at any time (or automatically purged after 30 days).</li>
+            <li><strong>Encrypted Local Backups (<code>.ppbak</code>):</strong> You can export an AES-256-GCM password-encrypted backup file to your device storage, USB drive, or personal cloud drive via Android's share sheet. Note that if you choose to save a backup to a third-party cloud provider (e.g., Google Drive), that provider's privacy policy governs the encrypted file you store there.</li>
+            <li><strong>Exported &amp; Shared Files:</strong> When you export a PDF/JPG, share a document, or export an <code>.ics</code> calendar event, Android hands the file to the app or destination you explicitly choose.</li>
+            <li><strong>Uninstall to Erase Everything:</strong> Uninstalling PaperPing immediately deletes all locally stored documents, page images, OCR text, reminders, and settings from the app sandbox.</li>
+          </ul>
+
+          <h3 id="data-safety">5. Google Play Data Safety Compliance</h3>
+          <p>
+            Below is the data disclosure summary corresponding to Google Play Console's Data Safety questionnaire for <strong>PaperPing (<code>com.paperping</code>)</strong>:
+          </p>
+
+          <div class="data-table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Collected?</th>
+                  <th>Shared with 3rd Parties?</th>
+                  <th>Purpose &amp; Processing Mode</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Scanned Documents, Photos &amp; Files</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag local">100% On-Device Private Sandbox</span></td>
+                </tr>
+                <tr>
+                  <td><strong>OCR Text, Notes, Tags &amp; Dates</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag local">100% On-Device SQLite + FTS5</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Biometrics / PIN / Passwords</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag local">Handled by Android OS / Local AES</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Personal Info (Name, Email, Contacts)</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">Not Requested / No Account Required</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Precise Location (GPS)</strong></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">No</span></td>
+                  <td><span class="status-tag none">Not Accessed</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Device or Other IDs (Advertising ID)</strong><br><small style="color: var(--text-dim);">Google Mobile Ads SDK (AdMob)</small></td>
+                  <td><span class="status-tag yes">Yes (Via SDK)</span></td>
+                  <td><span class="status-tag yes">Yes (Google AdMob)</span></td>
+                  <td><span class="status-tag local">Advertising, Frequency Capping &amp; Consent</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Approximate Location (IP-derived)</strong><br><small style="color: var(--text-dim);">Google Mobile Ads SDK (AdMob)</small></td>
+                  <td><span class="status-tag yes">Yes (Via SDK)</span></td>
+                  <td><span class="status-tag yes">Yes (Google AdMob)</span></td>
+                  <td><span class="status-tag local">Regional Ad Delivery &amp; Fraud Prevention</span></td>
+                </tr>
+                <tr>
+                  <td><strong>App Interactions (Ad Events)</strong><br><small style="color: var(--text-dim);">Google Mobile Ads SDK (AdMob)</small></td>
+                  <td><span class="status-tag yes">Yes (Via SDK)</span></td>
+                  <td><span class="status-tag yes">Yes (Google AdMob)</span></td>
+                  <td><span class="status-tag local">Ad Performance &amp; Rewarded Credit Fulfillment</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Diagnostics &amp; Crash Logs (Ad SDK)</strong><br><small style="color: var(--text-dim);">Google Mobile Ads SDK (AdMob)</small></td>
+                  <td><span class="status-tag yes">Yes (Via SDK)</span></td>
+                  <td><span class="status-tag yes">Yes (Google AdMob)</span></td>
+                  <td><span class="status-tag local">Ad SDK Stability &amp; Diagnostics (HTTPS)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size: 0.88rem; color: var(--text-dim);">
+            Note: Data collected by Google Mobile Ads SDK is encrypted in transit over HTTPS. Users can reset or delete their Android Advertising ID anytime in <em>Android Settings &rarr; Privacy &rarr; Ads</em>.
+          </p>
+
+          <h3>6. Hardware &amp; System Permissions</h3>
+          <p>PaperPing follows least-privilege access and only invokes device capabilities when needed:</p>
+          <ul>
+            <li><strong>Internet (<code>INTERNET</code>):</strong> Used only for Google UMP consent, optional Google Mobile Ads banner/rewarded requests, and optional first-time download of non-bundled ML Kit script packs if requested by Google Play Services. Core scanning, Latin/English OCR, search, reminders, and local exports work offline.</li>
+            <li><strong>Camera / Scanner (via Google ML Kit Document Scanner):</strong> Handled through Google Play Services' system document scanner UI when you tap <em>Scan document</em>. PaperPing does not access the camera in the background.</li>
+            <li><strong>Notifications (Android 13+ runtime prompt):</strong> Requested only to deliver due-date, expiry, and renewal reminders you confirm.</li>
+            <li><strong>Biometrics / Screen Lock:</strong> Used only when you voluntarily enable <em>App lock</em> in Settings.</li>
+            <li><strong>File Picker / Share Sheet:</strong> Used only when you voluntarily import images, restore/export a <code>.ppbak</code> backup, or share a PDF/JPG/<code>.ics</code> file.</li>
+          </ul>
+
+          <h3>7. Children's Privacy (COPPA &amp; GDPR-K)</h3>
+          <p>
+            PaperPing is not directed to children under 13 and does not knowingly collect personal information from children. All documents stay locally on-device with no accounts or registration. If you believe a child has submitted personal data through external correspondence, please contact us and we will promptly delete it.
+          </p>
+
+          <h3>8. Changes to This Policy</h3>
+          <p>
+            We may update this Privacy Policy as PaperPing evolves (for example, when adding new on-device features or updating regulatory disclosures). Any changes will be published on this page with an updated <strong>Effective Date</strong>.
+          </p>
+
+          <h3 id="contact">9. Contact Information &amp; Inquiries</h3>
+          <p>
+            If you have questions, feedback, data-safety inquiries, or concerns about this Privacy Policy or PaperPing's local-first architecture, please reach out directly:
+          </p>
+
+          <div class="contact-box">
+            <strong>PaperPing Legal &amp; Privacy Team</strong><br>
+            Developer: <strong>BlueSky Technologies</strong><br>
+            Package ID: <code>com.paperping</code><br>
+            Official Contact Email: <a href="mailto:blueskytechnologies06@gmail.com">blueskytechnologies06@gmail.com</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#overview">Back to Top</a>
+        <a href="#download">Google Play</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#privacy-policy">Privacy Policy</a>
+        <a href="#data-safety">Data Safety</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p>&copy; 2026 PaperPing &bull; BlueSky Technologies. All rights reserved.</p>
+      <p style="margin-top: 6px; font-size: 0.8rem; color: #475569;">
+        Contact: blueskytechnologies06@gmail.com &bull; Privacy-First Offline Document Scanner
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function openLightbox(src, caption) {
+      const modal = document.getElementById('lightboxModal');
+      const img = document.getElementById('lightboxImg');
+      const cap = document.getElementById('lightboxCaption');
+      img.src = src;
+      cap.textContent = caption || '';
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(event) {
+      if (event.target.id === 'lightboxModal' || event.target.classList.contains('lightbox-close')) {
+        const modal = document.getElementById('lightboxModal');
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        const modal = document.getElementById('lightboxModal');
+        if (modal.classList.contains('active')) {
+          modal.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+      }
+    });
+
+    // Smooth scroll to top for brand / Overview link
+    document.querySelectorAll('a[href="#overview"]').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (history.pushState) {
+          history.pushState(null, null, '#overview');
+        }
+      });
+    });
+
+    // 1. Ambient Document Grid / Scan Node Network Canvas
+    (function initScanCanvas() {
+      const canvas = document.getElementById('scanCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width, height;
+      let particles = [];
+      let animId;
+      let isVisible = true;
+
+      function resize() {
+        const parent = canvas.parentElement;
+        width = canvas.width = parent.offsetWidth;
+        height = canvas.height = parent.offsetHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      const count = Math.min(Math.floor(width / 26), 46);
+      for (let i = 0; i < count; i++) {
+        const palette = [
+          'rgba(56, 189, 248, ',
+          'rgba(116, 143, 252, ',
+          'rgba(251, 191, 36, '
+        ];
+        particles.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: (Math.random() - 0.5) * 0.45,
+          radius: Math.random() * 2 + 1,
+          color: palette[Math.random() > 0.85 ? 2 : Math.random() > 0.45 ? 0 : 1]
+        });
+      }
+
+      function draw() {
+        if (!isVisible) return;
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = p.color + '0.72)';
+          ctx.fill();
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const dx = p.x - p2.x;
+            const dy = p.y - p2.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+
+            if (dist < 115) {
+              const alpha = (1 - dist / 115) * 0.24;
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              ctx.strokeStyle = p.color + alpha + ')';
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+        animId = requestAnimationFrame(draw);
+      }
+      draw();
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            isVisible = entry.isIntersecting;
+            if (isVisible) {
+              cancelAnimationFrame(animId);
+              draw();
+            }
+          });
+        }, { threshold: 0.1 });
+        observer.observe(canvas);
+      }
+    })();
+
+    // 2. Live PaperPing Feature Ticker
+    (function initStatusTicker() {
+      const tickerEl = document.getElementById('statusTickerText');
+      if (!tickerEl) return;
+
+      const phrases = [
+        "Local Vault: allowBackup=false • Zero cloud sync",
+        "ML Kit OCR v2: 5 offline scripts ready in Airplane Mode",
+        "Smart Filing: Title, amount, ref # & due-date candidates",
+        "AES-256-GCM Backup: Encrypted .ppbak exports on your terms",
+        "Privacy Guard: Scans & OCR text never leave your phone"
+      ];
+
+      let phraseIdx = 0;
+      let charIdx = 0;
+      let isDeleting = false;
+      let delay = 60;
+
+      function type() {
+        const current = phrases[phraseIdx];
+        if (isDeleting) {
+          tickerEl.textContent = current.substring(0, charIdx - 1);
+          charIdx--;
+          delay = 20;
+        } else {
+          tickerEl.textContent = current.substring(0, charIdx + 1);
+          charIdx++;
+          delay = 38;
+        }
+
+        if (!isDeleting && charIdx === current.length) {
+          isDeleting = true;
+          delay = 2400;
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          phraseIdx = (phraseIdx + 1) % phrases.length;
+          delay = 380;
+        }
+
+        setTimeout(type, delay);
+      }
+      setTimeout(type, 650);
+    })();
+  </script>
 </body>
 </html>
